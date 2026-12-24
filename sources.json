@@ -1,0 +1,72 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-24T00:00:00Z",
+  "sources": [
+    {
+      "id": "hitmo",
+      "name": "Hitmo",
+      "enabled": true,
+      "priority": 1,
+      "baseUrl": "https://rus.hitmotop.com",
+      "searchUrlTemplate": "https://rus.hitmotop.com/search?q={query}",
+      "headers": {
+        "Referer": "https://rus.hitmotop.com/",
+        "Accept-Language": "ru-RU,ru;q=0.9,en-US;q=0.8,en;q=0.7"
+      },
+      "itemSelector": "li.tracks__item",
+      "titleSelector": ".track__title",
+      "artistSelector": ".track__desc",
+      "durationSelector": ".track__fulltime",
+      "audioUrlSelector": "a.track__download-btn",
+      "audioUrlAttr": "href",
+      "coverSelector": ".track__img",
+      "coverAttr": "style",
+      "jsonMetaAttr": "data-musmeta",
+      "jsonTitleKey": "title",
+      "jsonArtistKey": "artist",
+      "jsonAudioUrlKey": "url",
+      "jsonCoverKey": "img",
+      "jsonIdKey": "id"
+    },
+    {
+      "id": "muzofond",
+      "name": "Muzofond",
+      "enabled": true,
+      "priority": 2,
+      "baseUrl": "https://muzofond.fm",
+      "searchUrlTemplate": "https://muzofond.fm/search/{query}",
+      "headers": {
+        "Referer": "https://muzofond.fm/",
+        "Accept-Language": "ru-RU,ru;q=0.9,en-US;q=0.8,en;q=0.7"
+      },
+      "itemSelector": "li.item",
+      "titleSelector": "span.track",
+      "artistSelector": "span.artist",
+      "durationSelector": ".duration",
+      "audioUrlSelector": "li.play",
+      "audioUrlAttr": "data-url",
+      "coverSelector": ".cover",
+      "coverAttr": "style"
+    },
+    {
+      "id": "sefon",
+      "name": "Sefon",
+      "enabled": true,
+      "priority": 3,
+      "baseUrl": "https://sefon.pro",
+      "searchUrlTemplate": "https://sefon.pro/search/{query}/",
+      "headers": {
+        "Referer": "https://sefon.pro/",
+        "Accept-Language": "ru-RU,ru;q=0.9,en-US;q=0.8,en;q=0.7"
+      },
+      "itemSelector": ".mp3",
+      "titleSelector": ".song_name a",
+      "artistSelector": ".artist_name a",
+      "durationSelector": ".value",
+      "audioUrlSelector": "a.b_btn.download",
+      "audioUrlAttr": "href",
+      "coverSelector": ".cover img",
+      "coverAttr": "src"
+    }
+  ]
+}
