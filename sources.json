@@ -1,32 +1,27 @@
 {
-  "version": 3,
-  "updatedAt": "2026-12-24T23:50:00Z",
+  "version": 6,
+  "updatedAt": "2026-12-25T00:35:00Z",
   "sources": [
     {
-      "id": "hitmo",
-      "name": "Hitmo",
+      "id": "mailru",
+      "name": "Mail.ru",
       "enabled": true,
       "priority": 1,
-      "baseUrl": "https://rus.hitmotop.com",
-      "searchUrlTemplate": "https://rus.hitmotop.com/search?q={query}",
+      "baseUrl": "https://m.my.mail.ru",
+      "searchUrlTemplate": "https://m.my.mail.ru/music/search/{query}",
       "headers": {
-        "Referer": "https://rus.hitmotop.com/",
-        "Accept-Language": "ru-RU,ru;q=0.9,en-US;q=0.8,en;q=0.7"
+        "Referer": "https://m.my.mail.ru/",
+        "Accept-Language": "en-US,en;q=0.9,ru-RU;q=0.8,ru;q=0.7"
       },
-      "itemSelector": "li.tracks__item",
-      "titleSelector": ".track__title",
-      "artistSelector": ".track__desc",
-      "durationSelector": ".track__fulltime",
-      "audioUrlSelector": "a.track__download-btn",
-      "audioUrlAttr": "href",
-      "coverSelector": ".track__img",
-      "coverAttr": "style",
-      "jsonMetaAttr": "data-musmeta",
-      "jsonTitleKey": "title",
-      "jsonArtistKey": "artist",
-      "jsonAudioUrlKey": "url",
-      "jsonCoverKey": "img",
-      "jsonIdKey": "id"
+      "itemSelector": "div.eventContent__audio",
+      "titleSelector": ".eventContent__audio-title",
+      "titleAttr": "data-audio-title",
+      "artistSelector": ".eventContent__audio-author",
+      "durationSelector": ".eventContent__audio-dur",
+      "audioUrlSelector": "",
+      "audioUrlAttr": "data-audio-src",
+      "coverSelector": "",
+      "coverAttr": ""
     },
     {
       "id": "drivemusic",
@@ -37,7 +32,7 @@
       "searchUrlTemplate": "https://ru.drivemusic.me/?do=search&subaction=search&story={query}",
       "headers": {
         "Referer": "https://ru.drivemusic.me/",
-        "Accept-Language": "ru-RU,ru;q=0.9,en-US;q=0.8,en;q=0.7"
+        "Accept-Language": "en-US,en;q=0.9,ru-RU;q=0.8,ru;q=0.7"
       },
       "itemSelector": "div.music-popular-wrapper",
       "titleSelector": "a.popular-play-author",
@@ -69,47 +64,30 @@
       "coverAttr": "src"
     },
     {
-      "id": "mp3party",
-      "name": "Mp3Party",
+      "id": "hitmo",
+      "name": "Hitmo",
       "enabled": true,
       "priority": 4,
-      "baseUrl": "https://mp3party.net",
-      "searchUrlTemplate": "https://mp3party.net/search?q={query}",
+      "baseUrl": "https://rus.hitmotop.com",
+      "searchUrlTemplate": "https://rus.hitmotop.com/search?q={query}",
       "headers": {
-        "Referer": "https://mp3party.net/",
+        "Referer": "https://rus.hitmotop.com/",
         "Accept-Language": "ru-RU,ru;q=0.9,en-US;q=0.8,en;q=0.7"
       },
-      "itemSelector": "div.track.song-item",
-      "titleSelector": ".track__user-panel",
-      "titleAttr": "data-js-song-title",
-      "artistSelector": ".track__user-panel",
-      "artistAttr": "data-js-artist-name",
-      "durationSelector": ".track__info-item",
-      "audioUrlSelector": ".track__user-panel",
-      "audioUrlAttr": "data-js-url",
-      "coverSelector": "img.track__image",
-      "coverAttr": "src"
-    },
-    {
-      "id": "muzofond",
-      "name": "Muzofond",
-      "enabled": true,
-      "priority": 5,
-      "baseUrl": "https://muzofond.fm",
-      "searchUrlTemplate": "https://muzofond.fm/search/{query}",
-      "headers": {
-        "Referer": "https://muzofond.fm/",
-        "Accept-Language": "ru-RU,ru;q=0.9,en-US;q=0.8,en;q=0.7"
-      },
-      "itemSelector": "li.item",
-      "titleSelector": "span.track",
-      "artistSelector": "span.artist",
-      "durationSelector": ".duration",
-      "durationAttr": "data-duration",
-      "audioUrlSelector": "li.play",
-      "audioUrlAttr": "data-url",
-      "coverSelector": "",
-      "coverAttr": "data-img"
+      "itemSelector": "li.tracks__item",
+      "titleSelector": ".track__title",
+      "artistSelector": ".track__desc",
+      "durationSelector": ".track__fulltime",
+      "audioUrlSelector": "a.track__download-btn",
+      "audioUrlAttr": "href",
+      "coverSelector": ".track__img",
+      "coverAttr": "style",
+      "jsonMetaAttr": "data-musmeta",
+      "jsonTitleKey": "title",
+      "jsonArtistKey": "artist",
+      "jsonAudioUrlKey": "url",
+      "jsonCoverKey": "img",
+      "jsonIdKey": "id"
     }
   ]
 }
