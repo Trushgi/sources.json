@@ -1,10 +1,10 @@
 {
-  "version": 1,
-  "updatedAt": "2026-12-24T00:00:00Z",
+  "version": 2,
+  "updatedAt": "2026-12-24T23:30:00Z",
   "sources": [
     {
       "id": "hitmo",
-      "name": "Hitmomo",
+      "name": "Hitmo",
       "enabled": true,
       "priority": 1,
       "baseUrl": "https://rus.hitmotop.com",
@@ -29,10 +29,52 @@
       "jsonIdKey": "id"
     },
     {
+      "id": "mp3party",
+      "name": "Mp3Party",
+      "enabled": true,
+      "priority": 2,
+      "baseUrl": "https://mp3party.net",
+      "searchUrlTemplate": "https://mp3party.net/search?q={query}",
+      "headers": {
+        "Referer": "https://mp3party.net/",
+        "Accept-Language": "ru-RU,ru;q=0.9,en-US;q=0.8,en;q=0.7"
+      },
+      "itemSelector": "div.track.song-item",
+      "titleSelector": ".track__user-panel",
+      "titleAttr": "data-js-song-title",
+      "artistSelector": ".track__user-panel",
+      "artistAttr": "data-js-artist-name",
+      "durationSelector": ".track__info-item",
+      "audioUrlSelector": ".track__user-panel",
+      "audioUrlAttr": "data-js-url",
+      "coverSelector": "img.track__image",
+      "coverAttr": "src"
+    },
+    {
+      "id": "lightaudio",
+      "name": "LightAudio",
+      "enabled": true,
+      "priority": 3,
+      "baseUrl": "https://lightaudio.ru",
+      "searchUrlTemplate": "https://lightaudio.ru/mp3/{query}",
+      "headers": {
+        "Referer": "https://lightaudio.ru/",
+        "Accept-Language": "ru-RU,ru;q=0.9,en-US;q=0.8,en;q=0.7"
+      },
+      "itemSelector": "div.item[itemprop=track]",
+      "titleSelector": "span.title[itemprop=name]",
+      "artistSelector": "span.autor",
+      "durationSelector": "span.d",
+      "audioUrlSelector": "a.down",
+      "audioUrlAttr": "href",
+      "coverSelector": "a.play img",
+      "coverAttr": "src"
+    },
+    {
       "id": "muzofond",
       "name": "Muzofond",
       "enabled": true,
-      "priority": 2,
+      "priority": 4,
       "baseUrl": "https://muzofond.fm",
       "searchUrlTemplate": "https://muzofond.fm/search/{query}",
       "headers": {
@@ -43,30 +85,12 @@
       "titleSelector": "span.track",
       "artistSelector": "span.artist",
       "durationSelector": ".duration",
+      "durationAttr": "data-duration",
       "audioUrlSelector": "li.play",
       "audioUrlAttr": "data-url",
-      "coverSelector": ".cover",
-      "coverAttr": "style"
-    },
-    {
-      "id": "sefon",
-      "name": "Sefon",
-      "enabled": true,
-      "priority": 3,
-      "baseUrl": "https://sefon.pro",
-      "searchUrlTemplate": "https://sefon.pro/search/{query}/",
-      "headers": {
-        "Referer": "https://sefon.pro/",
-        "Accept-Language": "ru-RU,ru;q=0.9,en-US;q=0.8,en;q=0.7"
-      },
-      "itemSelector": ".mp3",
-      "titleSelector": ".song_name a",
-      "artistSelector": ".artist_name a",
-      "durationSelector": ".value",
-      "audioUrlSelector": "a.b_btn.download",
-      "audioUrlAttr": "href",
-      "coverSelector": ".cover img",
-      "coverAttr": "src"
+      "coverSelector": "",
+      "coverAttr": "data-img"
     }
   ]
 }
+
